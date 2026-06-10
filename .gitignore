@@ -1,0 +1,15 @@
+# Abaikan folder compiled Java
+**/bin/
+**/target/
+
+# Abaikan settings Eclipse yang personal
+**/.settings/
+**/.classpath
+**/.project
+
+# Abaikan file media/audio/video yang besar
+*.mp4
+*.mp3
+*.m4a
+transcriber/insta-culinary/
+transcriber/sementara/
