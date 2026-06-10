@@ -1,0 +1,37 @@
+[2026-05-25T15:13:17.757399600] === TCP FILE ANALYZER SERVER ===
+[2026-05-25T15:13:17.775397800] Server started on port 5000
+[2026-05-25T15:13:17.776566400] Waiting for client...
+[2026-05-25T15:13:30.102531500] Client connected: /127.0.0.1
+[2026-05-25T15:13:44.068728200] Received file path: C:\Users\user\OneDrive\SEMESTER 4\DAD Lab4\transcriber\transcriptions\transcription_20260523_155941.txt
+[2026-05-25T15:13:44.084377700] >> File analysis completed successfully.
+[2026-05-25T15:13:44.098102900] >> Analysis result successfully sent to client.
+[2026-05-25T15:13:44.100188700] Client connection closed.
+[2026-05-25T15:13:44.104259800] Waiting for client...
+[2026-05-25T15:14:53.151427900] Client connected: /127.0.0.1
+[2026-05-25T15:15:05.511111] Received file path: C:\Users\user\OneDrive\SEMESTER 4\DAD Lab4\transcriber\transcriptions\transcription_20260523_161937.txt
+[2026-05-25T15:15:05.514437200] >> File analysis completed successfully.
+[2026-05-25T15:15:05.516443100] >> Analysis result successfully sent to client.
+[2026-05-25T15:15:05.517444800] Client connection closed.
+[2026-05-25T15:15:05.518447700] Waiting for client...
+[2026-05-25T15:15:39.949926800] Client connected: /127.0.0.1
+[2026-05-25T15:15:54.038962800] Received file path: C:\Users\user\OneDrive\SEMESTER 4\DAD Lab4\transcriber\transcriptions\transcription_20260523_162448.txt
+[2026-05-25T15:15:54.041866] >> File analysis completed successfully.
+[2026-05-25T15:15:54.042896500] >> Analysis result successfully sent to client.
+[2026-05-25T15:15:54.043932600] Client connection closed.
+[2026-05-25T15:15:54.044942500] Waiting for client...
+[2026-05-25T15:16:14.503533400] Client connected: /127.0.0.1
+[2026-05-25T15:16:28.199966400] Received file path: C:\Users\user\OneDrive\SEMESTER 4\DAD Lab4\transcriber\transcriptions\transcription_20260523_163324.txt
+[2026-05-25T15:16:28.203240100] >> File analysis completed successfully.
+[2026-05-25T15:16:28.205245200] >> Analysis result successfully sent to client.
+[2026-05-25T15:16:28.206247700] Client connection closed.
+[2026-05-25T15:16:28.207327] Waiting for client...
+[2026-05-25T15:16:49.364190800] Client connected: /127.0.0.1
+[2026-05-25T15:17:03.471492] Received file path: C:\Users\user\OneDrive\SEMESTER 4\DAD Lab4\transcriber\transcriptions\transcription_20260523_164730.txt
+[2026-05-25T15:17:03.473851100] >> File analysis completed successfully.
+[2026-05-25T15:17:03.474881500] >> Analysis result successfully sent to client.
+[2026-05-25T15:17:03.475884400] Client connection closed.
+[2026-05-25T15:17:03.476887200] Waiting for client...
+[2026-05-25T15:53:52.000863800] === TCP FILE ANALYZER SERVER ===
+[2026-05-25T15:53:52.014132] Server started on port 5000
+[2026-05-25T15:53:52.015506800] Waiting for client...
+[2026-05-25T15:54:18.143119200] Client connected: /127.0.0.1

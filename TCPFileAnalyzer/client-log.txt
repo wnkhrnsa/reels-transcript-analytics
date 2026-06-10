@@ -1,0 +1,77 @@
+[2026-05-25T15:13:30.020871300] === TCP FILE ANALYZER CLIENT ===
+[2026-05-25T15:13:30.101528200] Connected to server.
+[2026-05-25T15:13:44.068728200] >> File path sent to server.
+[2026-05-25T15:13:44.098102900] >> Analysis received from server.
+[2026-05-25T15:13:44.114814600] 
+
+======== FILE ANALYSIS RESULT ========
+Tokens          : 247
+Sentences       : 42
+File Size (MB)  : 0.003
+Date Created    : 2026-05-23 15:59:41
+Date Modified   : 2026-05-23 15:59:41
+======================================
+
+[2026-05-25T15:13:44.116942700] Connection closed.
+[2026-05-25T15:14:53.074434200] === TCP FILE ANALYZER CLIENT ===
+[2026-05-25T15:14:53.151427900] Connected to server.
+[2026-05-25T15:15:05.511111] >> File path sent to server.
+[2026-05-25T15:15:05.520452900] >> Analysis received from server.
+[2026-05-25T15:15:05.535469200] 
+
+======== FILE ANALYSIS RESULT ========
+Tokens          : 269
+Sentences       : 29
+File Size (MB)  : 0.003
+Date Created    : 2026-05-23 16:19:37
+Date Modified   : 2026-05-23 16:19:37
+======================================
+
+[2026-05-25T15:15:05.537493] Connection closed.
+[2026-05-25T15:15:39.876190] === TCP FILE ANALYZER CLIENT ===
+[2026-05-25T15:15:39.949926800] Connected to server.
+[2026-05-25T15:15:54.038962800] >> File path sent to server.
+[2026-05-25T15:15:54.047034900] >> Analysis received from server.
+[2026-05-25T15:15:54.061318100] 
+
+======== FILE ANALYSIS RESULT ========
+Tokens          : 249
+Sentences       : 47
+File Size (MB)  : 0.003
+Date Created    : 2026-05-23 16:24:48
+Date Modified   : 2026-05-23 16:24:48
+======================================
+
+[2026-05-25T15:15:54.064370] Connection closed.
+[2026-05-25T15:16:14.430602800] === TCP FILE ANALYZER CLIENT ===
+[2026-05-25T15:16:14.503533400] Connected to server.
+[2026-05-25T15:16:28.199966400] >> File path sent to server.
+[2026-05-25T15:16:28.209332100] >> Analysis received from server.
+[2026-05-25T15:16:28.223324600] 
+
+======== FILE ANALYSIS RESULT ========
+Tokens          : 405
+Sentences       : 15
+File Size (MB)  : 0.003
+Date Created    : 2026-05-23 16:33:24
+Date Modified   : 2026-05-23 16:33:24
+======================================
+
+[2026-05-25T15:16:28.226362500] Connection closed.
+[2026-05-25T15:16:49.297005400] === TCP FILE ANALYZER CLIENT ===
+[2026-05-25T15:16:49.364190800] Connected to server.
+[2026-05-25T15:17:03.471492] >> File path sent to server.
+[2026-05-25T15:17:03.478261300] >> Analysis received from server.
+[2026-05-25T15:17:03.493013300] 
+
+======== FILE ANALYSIS RESULT ========
+Tokens          : 624
+Sentences       : 16
+File Size (MB)  : 0.005
+Date Created    : 2026-05-23 16:47:30
+Date Modified   : 2026-05-23 16:47:30
+======================================
+
+[2026-05-25T15:17:03.495079200] Connection closed.
+[2026-05-25T15:54:18.056499300] === TCP FILE ANALYZER CLIENT ===
+[2026-05-25T15:54:18.142119] Connected to server.
